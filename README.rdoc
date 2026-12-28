@@ -14,8 +14,8 @@ Value class for SMPTE timecode information
   Drop frame
   tc = Timecode.parse("00:00:10;12", fps = 29.97)
   
-  plus_ten = tc + Timecode.parse("10h", fps = 25)
-  plus_ten #=> "10:00:10:12"
+  plus_ten = tc + Timecode.parse("10:00:00;00", fps = 29.97)
+  plus_ten.to_s #=> "10:00:10;12"
 
 == INSTALL:
 
