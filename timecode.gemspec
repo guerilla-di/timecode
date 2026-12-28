@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "approximately", '~> 1.1'
 
-  spec.add_development_dependency "minitest", "~> 1"
+  spec.add_development_dependency "minitest", ">= 5.15", "< 7"
   spec.add_development_dependency "bundler"
   spec.add_development_dependency "rake", "~> 10.0"
 end
