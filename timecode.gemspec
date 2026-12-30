@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.authors       = ["Julik Tarkhanov"]
   spec.email         = ["me@julik.nl"]
 
-  spec.homepage = "http://guerilla-di.org/timecode"
+  spec.homepage = "https://github.com/guerilla-di/timecode"
   spec.summary = "Timecode value class"
   spec.license       = "MIT"
 

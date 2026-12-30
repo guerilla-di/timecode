@@ -1,6 +1,6 @@
 = timecode
 
-* http://guerilla-di.org/timecode
+* https://github.com/guerilla-di/timecode
 
 == DESCRIPTION:
 
