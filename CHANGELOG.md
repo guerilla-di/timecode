@@ -1,9 +1,9 @@
 # Changelog
 
-## 2.2.4 - 2026-12-30
+## 2.2.4 - 2027-01-01
 
 * Point the homepage at GitHub, since guerilla-di.org is no longer available
-* Fix the drop-frame example in the README
+* Rewrite the README in Markdown, and fix its drop-frame example
 * Replace `History.txt` with this changelog, and correct the release dates
 * Run the specs with Minitest 5.15+ and Rake 13 (Gwenaël Hagenmuller)
 
